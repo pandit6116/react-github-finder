@@ -1,18 +1,69 @@
-# React + Vite
+# GitHub Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+GitHub Finder is a React application that allows users to search for GitHub profiles and view their public information and repositories.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Search GitHub users
+- View profile details
+- Display followers and following
+- Show public repositories
+- Clean and simple UI
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## Built With
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- CSS
+- GitHub REST API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Project Structure
+
+react-github-finder
+
+src  
+ ├── components  
+ │   ├── Search.jsx  
+ │   ├── UserCard.jsx  
+ │   └── RepoList.jsx  
+
+ ├── App.jsx  
+ ├── App.css  
+ ├── index.css  
+ └── main.jsx  
+
+---
+
+## Installation
+
+Clone the repository:
+https://github.com/pandit6116/react-github-finder.git
+
+Go to project folder:
+cd react-github-finder
+
+
+Install dependencies:
+npm install
+
+Run the project:
+npm run dev
+
+---
+
+## How It Works
+
+1. User enters a GitHub username.
+2. The application sends a request to GitHub API.
+3. GitHub returns user profile data.
+4. React components display profile and repositories.
+
+
+---
